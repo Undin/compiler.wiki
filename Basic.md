@@ -147,3 +147,15 @@ fn i32.isEven(self) -> bool {
     return self % 2 == 0;
 }
 ```
+
+# Global variables
+You can declare variable out of function scope and use it in functions:
+```rust
+let a = 5;
+
+fn main() -> i32 {
+    return a;
+}
+```
+
+As local variables globals must be initialized at the declaration, but in contrast to the local variable initialization expression must be constant.

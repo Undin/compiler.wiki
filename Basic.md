@@ -95,6 +95,12 @@ let y = t.1;
 let z = t.2;
 ```
 
+Also it allows  to change field value by index:
+```rust
+let t = (1, 2, 3);
+t.1 = 4;
+```
+
 ### Destructuring let
 You can access the fields in a tuple through a destructuring let:
 ```rust

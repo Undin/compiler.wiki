@@ -95,8 +95,8 @@ let y = t.1;
 let z = t.2;
 ```
 
-### Destructive declaration
-You can access the fields in a tuple through a destructing let:
+### Destructuring let
+You can access the fields in a tuple through a destructuring let:
 ```rust
 let t = (1, 2, 3);
 let (x, y, z) = t;

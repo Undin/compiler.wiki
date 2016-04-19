@@ -9,3 +9,5 @@
   * [Tuples](https://github.com/Undin/compiler/wiki#tuples)
     * [Tuple indexing](https://github.com/Undin/compiler/wiki#tuple-indexing)
     * [Destructuring let](https://github.com/Undin/compiler/wiki#destructuring-let)
+* [Functions](https://github.com/Undin/compiler/wiki#functions)
+  * [Extension functions](https://github.com/Undin/compiler/wiki#extension-functions)

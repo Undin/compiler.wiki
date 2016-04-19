@@ -1,0 +1,103 @@
+# Variable bindings
+```rust
+let a: i32 = 5;
+```
+Variable bindings are required to be initialized.
+
+You may not use type annotations if type of initialization expression is uniquely determined.
+```rust
+let a = 5;
+```
+
+All variables are mutable so you can change their values.
+```rust
+let a = 5;
+a = 10;
+```
+# Types
+## Booleans
+`bool` type has two value: `true` and `false`.
+```rust
+let a: bool = true;
+let b = false;
+```
+### Supported operations
+You can perform standard boolean operations: `&&`, `||` and `!`.
+```rust
+let a = true && false || true;
+let b = !a;
+```
+Equal operation `==` and `!=` are also supported.
+```rust
+let a = true != false;
+```
+
+## Integers
+`i32` is the 32-bit signed integer type.
+```rust
+let x: i32 = 5;
+```
+### Supported operations
+* Arithmetic: `+`, `-`, `*`, `/`, `%`
+* Equal: `==`, `!=`
+* Comparison: `<`, `<=`, `>`, `>=`
+```rust
+let a = 5; // a: i32
+let b = a + 6; // b: i32
+let c = a > b; // c: bool
+```
+
+## Arrays
+Array is a fixed-size list of elements of the same type.
+```rust
+let a = [1, 2, 3]; // a: [i32; 3]
+```
+Arrays has `[T; N]` type where `T` is type of elements and `N` is a compile-time constant, for the length of the array.
+
+There’s a shorthand for initializing each element of an array to the same value:
+```rust
+let a = [0; 10]; // a: [i32; 10]
+```
+
+Element type does not have to be primitive, array can contain any supported type:
+```rust
+let m = [[1, 2], [3, 4]]; // m: [[i32; 2]; 2]
+```
+
+### Array indexing
+Arrays support access to element by index:
+```rust
+let a = [1, 2, 3];
+let e = a[1];
+a[2] = 0;
+```
+
+## Tuples
+A tuple is an ordered list of fixed size.
+```rust
+let t: (i32, bool) = (1, false);
+```
+
+Note: one length tuples are not supported.
+
+Like arrays tuples can contain any supported types:
+
+```rust
+let t = ((1, 2), 3); // t: ((i32, i32), i32)
+```
+
+### Tuple indexing
+You can also access fields of a tuple with indexing syntax:
+```rust
+let t = (1, 2, 3);
+let x = t.0;
+let y = t.1;
+let z = t.2;
+```
+
+### Destructive declaration
+You can access the fields in a tuple through a destructing let:
+```rust
+let t = (1, 2, 3);
+let (x, y, z) = t;
+```

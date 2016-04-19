@@ -34,8 +34,8 @@ while (x > 0) {
 Expression in parentheses must have `bool` types. Braces are required.
 
 # I/O
-## Print and println
-There are `print` and `println` statements to print to standart output `bool` and `i32` values.
+## Print
+There are `print` and `println` statements to print to standard output `bool` and `i32` values.
 ```rust
 let x = 5;
 println(x);

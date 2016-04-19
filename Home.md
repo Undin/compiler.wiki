@@ -101,3 +101,43 @@ You can access the fields in a tuple through a destructuring let:
 let t = (1, 2, 3);
 let (x, y, z) = t;
 ```
+
+# Functions
+Every program has at least one function, the `main` function:
+```rust
+fn main() -> i32 {
+    return 0;
+}
+```
+
+Each function must have return type and `return` expression in its body.
+
+Functions may have arguments. Unlike `let`, you must declare the types of function arguments.
+```rust
+fn add(x: i32, y: i32) -> i32 {
+    return x + y;
+}
+```
+
+Each supported type can be passed to function and can be returned from it:
+```rust
+fn toArray(t: (i32, i32)) -> [i32; 2] {
+    return [t.0, t.1];
+}
+```
+
+Function overloading is not allowed.
+
+## Extension function
+You can extend any type with extension function and use point syntax for this type:
+```rust
+fn main() -> i32 {
+    let a = 1.isEven(); // point syntax
+    let b = isEven(1); // standard syntax is also allowed for extension function
+    return 0;
+}
+
+fn i32.isEven(self) -> bool {
+    return self % 2 == 0;
+}
+```

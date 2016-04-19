@@ -128,7 +128,7 @@ fn toArray(t: (i32, i32)) -> [i32; 2] {
 
 Function overloading is not allowed.
 
-## Extension function
+## Extension functions
 You can extend any type with extension function and use point syntax for this type:
 ```rust
 fn main() -> i32 {

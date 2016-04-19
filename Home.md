@@ -162,7 +162,7 @@ As local variables globals must be initialized at the declaration, but in contra
 
 # Control flow
 ## If
-Supported C-like `if`.
+Support C-like `if`.
 
 `if` with only `then` branch:
 ```rust
@@ -185,7 +185,7 @@ if (x > 0) {
 Expression in parentheses must have `bool` types. Braces are required.
 
 ## Loops
-Supported C-like `while`.
+Support C-like `while`.
 ```rust
 let x = 5;
 while (x > 0) {
